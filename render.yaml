@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: domainward
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: RATE_LIMIT
+        value: "60"
+      - key: CACHE_TTL_MS
+        value: "300000"

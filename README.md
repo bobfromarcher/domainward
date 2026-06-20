@@ -73,7 +73,8 @@ Each entry in `checks` has an `id`, `title`, `status` (`pass`, `warn`, `fail`, `
 The image is a plain Node server with no third-party dependencies, so it runs anywhere that runs a container or a Node process:
 
 - **Docker / any VM:** `docker run -p 8080:8080 domainward`.
-- **Render or Railway:** point at this repo, they detect the Dockerfile, set the port to `8080`.
+- **Render:** this repo includes a `render.yaml` blueprint. In Render, choose New, then Blueprint, connect the repo, and it provisions the service with a health check and a live HTTPS URL.
+- **Railway:** New Project, Deploy from repo. Railway detects the Dockerfile and assigns `PORT` automatically.
 - **Fly.io:** `fly launch` picks up the Dockerfile.
 
 DNSSEC checking uses a direct UDP DNS query. Most container hosts allow outbound UDP on port 53, but some serverless platforms block raw UDP, in which case the DNSSEC check degrades to "not checked" and the rest of the audit still works. For that reason a container or VM is the most reliable host.
