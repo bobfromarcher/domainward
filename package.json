@@ -1,0 +1,20 @@
+{
+  "name": "@bobfromarcher/domainward",
+  "publishConfig": { "access": "public" },
+  "version": "1.0.0",
+  "description": "A single HTTP API over the mailward and dnsward audit engines: one request returns a domain's email-authentication and DNS-health report with an overall grade. Built on Node's http, no third-party runtime code, no AI.",
+  "bin": { "domainward": "bin/domainward.js" },
+  "main": "lib/server.js",
+  "scripts": { "test": "node test/test.js", "start": "node bin/domainward.js" },
+  "keywords": [
+    "domain", "dns", "email", "deliverability", "spf", "dkim", "dmarc",
+    "dnssec", "api", "http", "audit", "self-hosted", "zero-dependency"
+  ],
+  "author": "bobfromarcher",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/bobfromarcher/domainward.git" },
+  "bugs": { "url": "https://github.com/bobfromarcher/domainward/issues" },
+  "homepage": "https://github.com/bobfromarcher/domainward#readme",
+  "engines": { "node": ">=16" },
+  "files": ["bin/", "lib/", "README.md", "LICENSE"]
+}

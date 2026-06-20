@@ -1,0 +1,21 @@
+<svg width="385" height="218" viewBox="0 0 385 218" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" role="img" aria-label="Terminal demo: curl /v1/audit/stripe.com">
+<style>
+.ln{opacity:0;animation:rise .32s ease forwards}
+@keyframes rise{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cur{animation:blink 1.1s step-end infinite}
+</style>
+<rect x="0" y="0" width="385" height="218" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="0" width="385" height="32" rx="10" fill="#161b22"/>
+<rect x="0" y="20" width="385" height="12" fill="#161b22"/>
+<circle cx="18" cy="16" r="5" fill="#ff5f56"/><circle cx="36" cy="16" r="5" fill="#ffbd2e"/><circle cx="54" cy="16" r="5" fill="#27c93f"/>
+<text x="192.5" y="20" fill="#7d8590" text-anchor="middle" font-size="12">curl /v1/audit/stripe.com</text>
+<text xml:space="preserve" x="18" y="69"><tspan fill="#3fb950">$ </tspan><tspan fill="#e6edf3">curl /v1/audit/stripe.com</tspan></text>
+<rect class="cur" x="235.0" y="57.0" width="7.5" height="15" fill="#c9d1d9"/>
+<text class="ln" xml:space="preserve" x="18" y="88" fill="#c9d1d9" style="animation-delay:0.35s">{</text>
+<text class="ln" xml:space="preserve" x="18" y="107" fill="#c9d1d9" style="animation-delay:0.47s">  &quot;domain&quot;: &quot;stripe.com&quot;,</text>
+<text class="ln" xml:space="preserve" x="18" y="126" fill="#c9d1d9" style="animation-delay:0.59s">  &quot;overall&quot;: { &quot;score&quot;: 81, &quot;grade&quot;: &quot;B&quot; },</text>
+<text class="ln" xml:space="preserve" x="18" y="145" fill="#c9d1d9" style="animation-delay:0.71s">  &quot;mail&quot;:    { &quot;score&quot;: 87, &quot;grade&quot;: &quot;B&quot; },</text>
+<text class="ln" xml:space="preserve" x="18" y="164" fill="#c9d1d9" style="animation-delay:0.83s">  &quot;dns&quot;:     { &quot;score&quot;: 75, &quot;grade&quot;: &quot;C&quot; }</text>
+<text class="ln" xml:space="preserve" x="18" y="183" fill="#c9d1d9" style="animation-delay:0.95s">}</text>
+</svg>
